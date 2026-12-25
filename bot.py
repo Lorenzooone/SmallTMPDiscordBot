@@ -17,6 +17,8 @@ from timeout import setBotData
 timeouts = setBotData(bot)
 from deleteall import setBotData
 setBotData(bot)
+from tombola import setBotData
+setBotData(bot)
 
 @bot.event
 async def on_ready():
