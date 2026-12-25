@@ -41,7 +41,10 @@ def setBotData(bot):
             counter = 0
             target_name = '<@' + str(target.id) + '>'
             
-            channel, valid = intTryParse(channel)
+            channel_str = channel
+            if channel_str.startswith("<#"):
+                channel_str = channel_str[2:-1]
+            channel, valid = intTryParse(channel_str)
             if valid:
                 channel = await context.guild.fetch_channel(channel)
                 if(channel is not None):

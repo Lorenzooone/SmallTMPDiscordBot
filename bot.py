@@ -21,10 +21,10 @@ setBotData(bot)
 @bot.event
 async def on_ready():
     global timeouts
-    await timeouts.readData()
+    #await timeouts.readData()
     while True:
         await asyncio.sleep(TIME_VALUE)
-        await timeouts.check_times()
+        #await timeouts.check_times()
 
 TOKEN = os.getenv('DISCORD_TOKEN')
 bot.run(TOKEN)
