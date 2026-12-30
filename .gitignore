@@ -116,4 +116,5 @@ dmypy.json
 # Data text files
 timeout_list.txt
 settings.sh
+settings_prod.sh
 local_env/
